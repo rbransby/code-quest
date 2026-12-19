@@ -1,7 +1,29 @@
-# code-quest
+# Code Quest
 
-Working title for a web-based game that helps Rob's kids (about ages 8–10) learn coding by sequencing commands to finish levels.
+Working title for a web game that helps kids about ages 8–10 learn coding. The robot collects a battery by running a sequence of commands. Levels get harder as they are completed.
 
-This checkout was created at kickoff on 2026-12-19. Stack, level design, and final title are still unknown.
+## Play locally
 
-Application code lives in this repository. Plans, decisions, and session notes live in the Brainsby brain.
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Checks
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+## Progress and hosting
+
+- Without Supabase keys, progress stays in the browser.
+- Copy `.env.example` when a Supabase project exists. Do not commit keys.
+- Optional schema: `supabase/schema.sql`.
+- The app is a Next.js project intended for Vercel.
+
+Plans and decisions live in Brainsby, not in this repository.
