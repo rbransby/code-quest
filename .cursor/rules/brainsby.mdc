@@ -1,0 +1,10 @@
+---
+description: Connect this project's agents to its Brainsby memory
+alwaysApply: true
+---
+
+Follow the Brainsby section of the application's root `AGENTS.md`.
+Use `.brainsby.json` to find the brain checkout; paths are relative to the
+application root. Project: `code-quest`. Read relevant context on demand.
+Use the brain's `workflows/project.md` for mission work and writeback.
+Preserve existing instructions and append-only history. Keep this brain personal.
