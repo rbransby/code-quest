@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.brainsby.local.json
